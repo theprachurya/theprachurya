@@ -9,30 +9,30 @@
 
 <p align="center">
   Computer Science and Engineering student at SRM Institute of Science and Technology.<br />
-  I build software projects across full-stack web applications, computer vision, and multimodal ML.
+  I build software projects across offline-first full-stack apps, real-time computer vision, and multimodal ML.
 </p>
 
-## Featured projects
+## Featured builds
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h3>📖 PageTurn</h3>
-      <p>Offline-first personal EPUB reader, library manager, and reading habit tracker built with Next.js 16, Supabase, and IndexedDB.</p>
+      <p>Offline-first personal EPUB reader with IndexedDB LRU caching, E-Ink mode, 2-Page Spread, Focus Ruler, cross-book Highlights Hub, and Supabase Realtime sync.</p>
       <p><strong>TypeScript</strong> · <a href="https://page-turn-seven.vercel.app">Live site ↗</a></p>
       <a href="https://github.com/theprachurya/PageTurn">Repository ↗</a>
     </td>
     <td width="34%" valign="top">
-      <h3>🗓️ Study Quest</h3>
-      <p>Unified AI study planner, mind maps, Q&amp;A, Pomodoro focus timer, ambient soundscapes, and `.ics` calendar export.</p>
+      <h3>⚡ InkQuest</h3>
+      <p>Kinetic AI study planner featuring SM-2 spaced-repetition flashcards with Anki export, syllabus-grounded mentor Q&amp;A, Markmap knowledge graphs, and Pomodoro focus timer.</p>
       <p><strong>TypeScript</strong><br /><sub>Next.js 16 · MongoDB · Gemini</sub></p>
-      <a href="https://github.com/theprachurya/study-quest">Repository ↗</a>
+      <a href="https://github.com/theprachurya/InkQuest">Repository ↗</a>
     </td>
     <td width="33%" valign="top">
       <h3>🍽️ Saveur</h3>
-      <p>Deterministic recipe-aware restaurant ordering OS, Kitchen Display System, and double-entry inventory ledger.</p>
+      <p>KitchenOps POS &amp; KDS with live aging timers, interactive 10-table floor map, smart supplier POs, 2×2 Menu Engineering Matrix, and immutable COGS ledger.</p>
       <p><strong>JavaScript / HTML</strong> · <a href="https://saveur-restaurant-os.vercel.app">Live site ↗</a></p>
-      <a href="https://github.com/theprachurya/saveur-restaurant-os">Repository ↗</a>
+      <a href="https://github.com/theprachurya/Saveur">Repository ↗</a>
     </td>
   </tr>
 </table>
@@ -41,8 +41,8 @@
 
 | Repository | Scope and notes | Primary stack |
 | --- | --- | --- |
-| [av-deepfake-reliability](https://github.com/theprachurya/av-deepfake-reliability) | Reliability-aware audio-visual deepfake detection with identity-disjoint manifests, calibration, degradation evaluation, and local clip-review UI. | Python, PyTorch |
-| [road-safety-vision](https://github.com/theprachurya/road-safety-vision) | Driver-assistance simulation combining YOLOv8, ByteTrack, optical flow, relative MiDaS depth, WebSocket telemetry, and PDF reports. | Python (FastAPI), React |
+| [VeriGate](https://github.com/theprachurya/VeriGate) | Reliability-gated audio-visual deepfake forensics with sliding multi-window timeline scoring, blur/SNR diagnostics, calibration, and SHA-256 chain-of-custody verification. | Python, PyTorch |
+| [SightLine](https://github.com/theprachurya/SightLine) | Driver-assistance simulation combining YOLOv8, ByteTrack, optical flow, relative MiDaS depth, a 2D bird's-eye spatial radar HUD, synthetic scenarios, and CSV/PDF reports. | Python (FastAPI), React |
 | [portfolio](https://github.com/theprachurya/portfolio) | Static engineering portfolio site deployed with GitHub Pages ([Live site ↗](https://theprachurya.github.io/portfolio/)). | HTML, CSS, JS |
 
 ## GitHub activity
