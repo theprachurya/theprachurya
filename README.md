@@ -24,8 +24,8 @@
     </td>
     <td width="34%" valign="top">
       <h3>⚡ InkQuest</h3>
-      <p>Kinetic AI study planner featuring SM-2 spaced-repetition flashcards with Anki export, syllabus-grounded mentor Q&amp;A, Markmap knowledge graphs, and Pomodoro focus timer.</p>
-      <p><strong>TypeScript</strong><br /><sub>Next.js 16 · MongoDB · Gemini</sub></p>
+      <p>Full-stack Student OS featuring Today Command Center, PDF/DOCX syllabus &amp; citation-backed RAG tutor, practice quizzes, SM-2 flashcards (Anki export), assignments board, weighted GPA predictor, adaptive scheduler &amp; BYOK Gemini.</p>
+      <p><strong>TypeScript</strong><br /><sub>Next.js 16 · MongoDB · Gemini (BYOK)</sub></p>
       <a href="https://github.com/theprachurya/InkQuest">Repository ↗</a>
     </td>
     <td width="33%" valign="top">
