@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" width="1120" height="260" role="img" aria-label="Workshop shelves displaying languages, frameworks, and databases">
+<rect x="2" y="2" width="1116" height="256" rx="16" fill="#0f1714" stroke="#2d4438" stroke-width="2"/>
+<text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#8ea396">LANGUAGES</text>
+<rect x="28" y="98" width="1064" height="10" rx="3" fill="#4b3222"/>
+<rect x="28" y="106" width="1064" height="4" fill="#2d1e15"/>
+<rect x="36.0" y="54" width="200.0" height="42" rx="8" fill="#182520" stroke="#62a3e8" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="44.0" y="63" width="26" height="24" rx="5" fill="#62a3e8" fill-opacity="0.18"/>
+<text x="57.0" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#62a3e8">TS</text>
+<text x="78.0" y="79" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">TypeScript</text>
+<rect x="248.0" y="54" width="200.0" height="42" rx="8" fill="#182520" stroke="#e8be53" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="256.0" y="63" width="26" height="24" rx="5" fill="#e8be53" fill-opacity="0.18"/>
+<text x="269.0" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#e8be53">JS</text>
+<text x="290.0" y="79" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">JavaScript</text>
+<rect x="460.0" y="54" width="200.0" height="42" rx="8" fill="#182520" stroke="#68d6e3" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="468.0" y="63" width="26" height="24" rx="5" fill="#68d6e3" fill-opacity="0.18"/>
+<text x="481.0" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#68d6e3">PY</text>
+<text x="502.0" y="79" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">Python</text>
+<rect x="672.0" y="54" width="200.0" height="42" rx="8" fill="#182520" stroke="#56c278" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="680.0" y="63" width="26" height="24" rx="5" fill="#56c278" fill-opacity="0.18"/>
+<text x="693.0" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#56c278">SQL</text>
+<text x="714.0" y="79" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">SQL / PLpgSQL</text>
+<rect x="884.0" y="54" width="200.0" height="42" rx="8" fill="#182520" stroke="#8ea396" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="892.0" y="63" width="26" height="24" rx="5" fill="#8ea396" fill-opacity="0.18"/>
+<text x="905.0" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#8ea396">SH</text>
+<text x="926.0" y="79" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">Bash / Lua</text>
+<text x="36" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#8ea396">FRAMEWORKS &amp; DATA</text>
+<rect x="28" y="192" width="1064" height="10" rx="3" fill="#4b3222"/>
+<rect x="28" y="200" width="1064" height="4" fill="#2d1e15"/>
+<rect x="36.0" y="148" width="139.4" height="42" rx="8" fill="#182520" stroke="#fbf6e4" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="44.0" y="157" width="26" height="24" rx="5" fill="#fbf6e4" fill-opacity="0.18"/>
+<text x="57.0" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#fbf6e4">NX</text>
+<text x="78.0" y="173" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">Next.js 16</text>
+<rect x="187.4" y="148" width="139.4" height="42" rx="8" fill="#182520" stroke="#68d6e3" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="195.4" y="157" width="26" height="24" rx="5" fill="#68d6e3" fill-opacity="0.18"/>
+<text x="208.4" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#68d6e3">RC</text>
+<text x="229.4" y="173" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">React 19</text>
+<rect x="338.9" y="148" width="139.4" height="42" rx="8" fill="#182520" stroke="#68d6e3" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="346.9" y="157" width="26" height="24" rx="5" fill="#68d6e3" fill-opacity="0.18"/>
+<text x="359.9" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#68d6e3">TW</text>
+<text x="380.9" y="173" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">Tailwind v4</text>
+<rect x="490.3" y="148" width="139.4" height="42" rx="8" fill="#182520" stroke="#e06358" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="498.3" y="157" width="26" height="24" rx="5" fill="#e06358" fill-opacity="0.18"/>
+<text x="511.3" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#e06358">PT</text>
+<text x="532.3" y="173" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">PyTorch</text>
+<rect x="641.7" y="148" width="139.4" height="42" rx="8" fill="#182520" stroke="#56c278" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="649.7" y="157" width="26" height="24" rx="5" fill="#56c278" fill-opacity="0.18"/>
+<text x="662.7" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#56c278">FA</text>
+<text x="683.7" y="173" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">FastAPI</text>
+<rect x="793.1" y="148" width="139.4" height="42" rx="8" fill="#182520" stroke="#56c278" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="801.1" y="157" width="26" height="24" rx="5" fill="#56c278" fill-opacity="0.18"/>
+<text x="814.1" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#56c278">SB</text>
+<text x="835.1" y="173" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">Supabase</text>
+<rect x="944.6" y="148" width="139.4" height="42" rx="8" fill="#182520" stroke="#56c278" stroke-width="1.2" stroke-opacity="0.7"/>
+<rect x="952.6" y="157" width="26" height="24" rx="5" fill="#56c278" fill-opacity="0.18"/>
+<text x="965.6" y="173" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#56c278">MG</text>
+<text x="986.6" y="173" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ebe3c8">MongoDB</text>
+<text x="560" y="238" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#637a6e">daily drivers: arch / omarchy · hyprland · quickshell · neovim · vite · vercel</text>
+</svg>

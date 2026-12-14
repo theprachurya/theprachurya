@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 96" width="1120" height="96" role="img" aria-label="Thanks for stopping by">
+<defs>
+  <linearGradient id="footBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0f1714"/>
+    <stop offset="100%" stop-color="#14291f"/>
+  </linearGradient>
+  <clipPath id="footClip"><rect x="2" y="2" width="1116" height="92" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#footClip)">
+<rect x="2" y="2" width="1116" height="92" rx="14" fill="url(#footBg)"/>
+<rect x="0" y="76" width="1120" height="20" fill="#183828"/>
+<rect x="18" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="44" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="70" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="96" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="122" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="148" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="174" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="200" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="226" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="252" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="278" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="304" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="330" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="356" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="382" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="408" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="434" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="460" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="486" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="512" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="538" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="564" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="590" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="616" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="642" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="668" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="694" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="720" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="746" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="772" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="798" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="824" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="850" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="876" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="902" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="928" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="954" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="980" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="1006" y="70" width="4" height="6" fill="#2b6143"/>
+<rect x="1032" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="1058" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="1084" y="72" width="4" height="4" fill="#2b6143"/>
+<rect x="130" y="32" width="4" height="4" fill="#56c278" opacity="0.8"/>
+<rect x="260" y="48" width="4" height="4" fill="#fad46e" opacity="0.8"/>
+<rect x="870" y="36" width="4" height="4" fill="#68d6e3" opacity="0.8"/>
+<rect x="990" y="52" width="4" height="4" fill="#56c278" opacity="0.8"/>
+<text x="560" y="47" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#ebe3c8">thanks for stopping by · <tspan fill="#e8be53">safe travels through hyrule</tspan></text>
+</g>
+<rect x="2" y="2" width="1116" height="92" rx="14" fill="none" stroke="#2d4438" stroke-width="1.5"/>
+</svg>
