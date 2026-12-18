@@ -1,4 +1,4 @@
-# Prachurya Subhasmita
+# Prachurya
 
 I’m a final-year Computer Science student at SRMIST specializing in AI and ML. I build local-first web apps, computer vision pipelines, and tools for my Hyprland desktop.
 
